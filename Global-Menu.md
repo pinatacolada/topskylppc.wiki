@@ -7,7 +7,7 @@ The Global Menu is located on the top edge of the radar screen. It displays the 
 - Default Setting Resets all settings to their default values (keeps login callsign
 specific ones if they are active at the time). When clicked, a
 confirmation window will open, asking to confirm the reset.
-- Local Settings > Opens the Local Settings submenu
+- [https://github.com/pinatacolada/topskylppc/wiki/Local-Settings-submenu](Local Settings) > Opens the Local Settings submenu
 - Brightness Control > Opens the Brightness Control Window
 - Sign In… Loads personal settings. The settings are specified in a data file (see the Developer Guide). When clicked, a confirmation window will open, asking to confirm the settings change.
 - Sign Out… Clears any personal settings and resets all settings to their default values. When clicked, a confirmation window will open, asking to confirm the settings change.
